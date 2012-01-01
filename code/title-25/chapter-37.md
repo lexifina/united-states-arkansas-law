@@ -1,0 +1,102 @@
+# Title 25: State Government (Section 25-1-101 to Section 25-42-106)
+## Chapter 37 — Biobased Products Act of 2005 (Section 25-37-101 and Section 25-37-102)
+
+### Section 25-37-101 — Definitions
+
+As used in this chapter:
+(1)
+"Biobased product" means a product determined by the United States Secretary of Agriculture to be a commercial or industrial product, other than food or feed, that is composed, in whole or in significant part, of biological products or renewable domestic agricultural materials, including plant, animal, and marine materials or forestry materials;
+(2)
+(A)
+"Biomass" means any organic material that is available on a renewable or recurring basis.
+(B)
+"Biomass" includes:
+(i)
+Agricultural crops;
+(ii)
+Trees grown for energy production;
+(iii)
+Wood waste and wood residues;
+(iv)
+Plants, including aquatic plants and grasses;
+(v)
+Residues;
+(vi)
+Fibers;
+(vii)
+Animal wastes and other waste materials; and
+(viii)
+Fats, oils, and greases, including recycled fats, oils, and greases.
+(C)
+"Biomass" does not include:
+(i)
+Paper that is commonly recycled; or
+(ii)
+Unsegregated solid waste; and
+(3)
+"State agency" means any agency, institution, authority, department, board, commission, bureau, council, or other agency of the state supported by appropriation of state or federal funds, including, but not limited to:
+(A)
+The constitutional departments of the state;
+(B)
+The elected constitutional offices of the state;
+(C)
+The General Assembly, including, but not limited to:
+(i)
+The Legislative Council;
+(ii)
+The Legislative Joint Auditing Committee; and
+(iii)
+Any supporting agencies and bureaus of the Legislative Council and the Legislative Joint Auditing Committee;
+(D)
+The Arkansas Supreme Court;
+(E)
+The Court of Appeals;
+(F)
+The circuit courts;
+(G)
+The prosecuting attorneys; and
+(H)
+The Administrative Office of the Courts.
+HISTORY:
+Acts 2005, No. 542, §1.
+
+### Section 25-37-102 — Procurement of biobased products
+
+(a)
+After the date specified in the guidelines prepared under subsection (b) of this section, each state agency that procures any items designated in the guidelines shall give preference in making procurement decisions to the items composed of the highest percentage of biobased products that are:
+(1)
+Practicable; and
+(2)
+Consistent with maintaining a satisfactory level of competition.
+(b)
+(1)
+(A)
+The Office of State Procurement of the Department of Finance and Administration shall prepare and, from time to time, revise guidelines for the use of procuring agencies in complying with the requirements of this section.
+(B)
+The guidelines shall:
+(i)
+Be developed using federal guidelines that designate biobased products that qualify for preferred procurement as authorized by section 9002 of the Farm Security and Rural Investment Act of 2002, 7 U.S.C. §8102, as those federal guidelines and that federal law existed on January 1, 2005;
+(ii)
+Provide direct or indirect access to information regarding items identified or certified by federal rules, as they existed on January 1, 2005, that are or can be produced with biobased products and whose procurement by procuring agencies will carry out the objectives of this section;
+(iii)
+Set forth recommended practices with respect to the procurement of biobased products and items containing biobased materials; and
+(iv)
+Provide direct or indirect access to information on availability, relative price, performance, and environmental and public health benefits of biobased materials and items.
+(2)
+The office shall prepare final procurement guidelines under this section within one hundred eighty (180) days based on the federal regulations pursuant to 7 U.S.C. §8102 as they existed on January 1, 2005.
+(c)
+(1)
+The office shall implement the requirements of this section.
+(2)
+Every two (2) years beginning on or before June 30, 2006, the office shall report to the Joint Budget Committee during each regular session of the General Assembly on:
+(A)
+Actions taken by state agencies with regard to purchases of biobased products; and
+(B)
+Progress made in the implementation of this section, including agency compliance with subsection (b) of this section.
+(3)
+(A)
+Every two (2) years, on or before March 31, each state agency shall report to the office on the effectiveness of the agency's procurement program.
+(B)
+The office shall prepare and make available to each state agency a procedure for presenting the report required under subdivision (c)(3)(A) of this section.
+HISTORY:
+Acts 2005, No. 542, §1.
