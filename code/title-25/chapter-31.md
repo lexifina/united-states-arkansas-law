@@ -1,0 +1,76 @@
+# Title 25: State Government (Section 25-1-101 to Section 25-42-106)
+## Chapter 31 — Electronic Records and Signatures (Section 25-31-101 to Section 25-31-105)
+
+### Section 25-31-101 — Short title
+
+This chapter shall be known and may be cited as the "Arkansas Electronic Records and Signatures Act".
+HISTORY:
+Acts 1999, No. 718, §1.
+
+### Section 25-31-102 — Construction
+
+The provisions of this chapter shall be construed to promote the development of electronic government and electronic commerce. The Secretary of State shall develop guidelines for the use of electronic signatures and provide a register of electronic signature verification companies.
+HISTORY:
+Acts 1999, No. 718, §2.
+
+### Section 25-31-103 — Definitions
+
+As used in this chapter the term:
+(1)
+"Electronic signature" means an electronic or digital method executed or adopted by a party with the intent to be bound by or to authenticate a record, which is:
+(A)
+Unique to the person using it;
+(B)
+Capable of verification;
+(C)
+Under the sole control of the person using it; and
+(D)
+Linked to data in such a manner that if the data are changed the electronic signature is invalidated;
+(2)
+"Electronic signature verification company" means a company providing verification of an electronic signature. An electronic signature verification company shall obtain a surety bond in the amount of two hundred fifty thousand dollars ($250,000);
+(3)
+"Person" means a natural person, corporation, trust, partnership, incorporated or unincorporated association, or any other legal entity and also includes any department, agency, authority, or instrumentality of the state or its political subdivisions; and
+(4)
+"Record" means information that is inscribed on a tangible medium or that is stored in an electronic or other medium and is retrievable in perceivable form. "Record" includes both electronic records and printed, typewritten, and tangible records.
+HISTORY:
+Acts 1999, No. 718, §3.
+
+### Section 25-31-104 — Agreement to electronic record or signature
+
+(a)
+Any person may, but shall not be required to, accept or agree to be bound by an electronic record which is:
+(1)
+Executed or adopted with an electronic signature; and
+(2)
+Witnessed or notarized using an electronic signature, when that acceptance or agreement is otherwise required to be witnessed or notarized.
+(b)
+When a person or other entity accepts or agrees to be bound by an electronic record as provided in this section, then any rule of law which requires:
+(1)
+A record of that type to be in writing, shall be deemed satisfied;
+(2)
+A signature, shall be deemed satisfied; and
+(3)
+A witness or notary, shall be deemed satisfied by the electronic signature of the witness or notary.
+HISTORY:
+Acts 1999, No. 718, §4.
+
+### Section 25-31-105 — Unauthorized use of electronic signature
+
+(a)
+A person whose electronic signature is used in an unauthorized fashion may recover or obtain any or all of the following against the person who engaged in such an unauthorized use, provided that the use of the electronic signature in an unauthorized fashion was negligent, reckless, or intentional:
+(1)
+Actual damages;
+(2)
+Equitable relief, including, but not limited to, an injunction or restitution of money or property;
+(3)
+Punitive damages under the circumstances set forth in Arkansas law;
+(4)
+Reasonable attorney's fees and expenses; and
+(5)
+Any other relief which the court deems proper.
+(b)
+Nothing in this section shall preclude criminal sanctions.
+(c)
+Nothing in this section shall be deemed to waive the sovereign immunity otherwise provided by law to the state or any of its political subdivisions.
+HISTORY:
+Acts 1999, No. 718, §5.
