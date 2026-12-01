@@ -13,7 +13,7 @@ The law of Arkansas as a git history: one file per provision, with `git blame` a
 
 | Folder | Act | Versions | History |
 | --- | --- | ---: | --- |
-| `catalogue-2025r/` | Catalogue of Acts 1 to 301 of the 2025 Regular Session (metadata only, no Act text) | 16 | 300 Acts, approved 2025-01-16 to 2025-03-18 |
+| `data/catalogue-2025r/` | Catalogue of Acts 1 to 301 of the 2025 Regular Session (metadata only, no Act text) | 16 | 300 Acts, approved 2025-01-16 to 2025-03-18 |
 
 **Source.** The Acts pages of the [Arkansas State Legislature](https://arkleg.state.ar.us/Acts) (Bureau of Legislative Research). English. **This repository holds metadata only, no law text.** For each catalogued Act of the 2025 Regular Session it records the Act number, the bill number, the title printed on the Act, the approval date and the address of the official PDF.
 
