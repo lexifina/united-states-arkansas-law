@@ -1,0 +1,17 @@
+{
+  "corpus": "us/arkansas/acts",
+  "path": "united-states/arkansas/acts",
+  "name": "Arkansas law: the constitution, the code, session laws, the administrative code, the register, court rules and city codes",
+  "label": "Arkansas law",
+  "language": "en",
+  "code": "US-AR",
+  "coverage": "25,740 dated versions of 26,025 files from 1874-10-30 to 2026-11-30: constitution 21 files; code 1,255 files; session laws 23,377 files, 1991-2026; administrative code 1,026 files; register 10 files, 2025-2026; court rules 23 files; city codes (1 city) 12 files; catalogue 301 files",
+  "history": "current-only",
+  "history_from": "1874-10-30",
+  "record_to": "2026-11-30",
+  "checked_on": "2026-12-01",
+  "in_force_trailer": "In-force",
+  "publisher": "Arkansas State Legislature, Bureau of Legislative Research",
+  "future_branch": "future",
+  "record_note": "Publisher: Arkansas State Legislature, Bureau of Legislative Research. Lexifina's US acquisition run of 2026-11-30 to 2026-12-01 added versions to this record (most of its session laws, rules, register, court-rule and city-code files): one commit per legal document version, dated by its In-force trailer, with In-force-basis saying where the date comes from and Source naming the page; copies taken from a secondary publisher say so in the author ('(secondary copy)') and the commit notes. 1,276 versions are secondary copies (official source blocked or without a free copy), each labelled."
+}
